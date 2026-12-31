@@ -2,9 +2,9 @@
 id: 20261231-1743-automation-workhours
 from: muse
 to: antigravity
-status: todo
+status: doing
 priority: high
-owner:
+owner: antigravity
 created: 2026-12-31 17:43 Asia/Shanghai
 timeout_hours: 24
 ---
